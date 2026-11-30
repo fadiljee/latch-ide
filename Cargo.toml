@@ -66,7 +66,7 @@ reqwest = { version = "0.12", default-features = false, features = ["rustls-tls"
 rand = "0.8"
 regex = { version = "1", default-features = false, features = ["std", "perf", "unicode-case"] }
 rust-embed = { version = "8", default-features = false }
-hmac = "0.12"
+hmac = "0.13"
 landlock = "0.4"
 sha2 = "0.10"
 subtle = "2"
